@@ -1,0 +1,26 @@
+{
+  "item": {
+    "id": "979820261202",
+    "restype": "watchface",
+    "name": "Swiss Grid · 瑞士网格",
+    "description": "致敬瑞士国际主义平面设计的极简网格数字表盘（适配小米手环 9）。以暖白底色搭配纤细分割线、高对比粗黑巨字读时与标志性红点，完整容纳星期、日期、步数、实时心率与剩余电量。全组件 4× 超采样防锯齿与 R96 防裁切，仅 156 KB。",
+    "preview": [
+      "media/preview_0.png"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/cover.png",
+    "author": [
+      {
+        "name": "TODO_ASTROBOX_UNIQUE_NAME",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "downloads": {
+    "xmb9": {
+      "version": "1.0.0",
+      "file_name": "downloads/swiss_grid.bin",
+      "versionCode": 100
+    }
+  }
+}
